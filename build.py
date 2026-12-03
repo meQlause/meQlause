@@ -247,7 +247,6 @@ def readme(P):
              ("jack", "Jack toolchain", "JackCompiler"), ("plugins", "Claude Code plugins: pspt and q-motion", "pspt"), ("novamail", "NovaMail", "NovaMail"), ("xeno-swarm", "Xeno Swarm: Last Light", "xeno-swarm")]
     grid = '<p align="center">\n' + "\n".join(f'  <a href="https://github.com/meQlause/{r}"><img src="assets/card-{f}.svg" width="49%" alt="{a}" /></a>' for f, a, r in cards) + "\n</p>\n"
     bg, t, ic, tx = "0b0f1a", "22d3ee", "8b5cf6", "c9d4f5"
-    col = f"bg_color={bg}&title_color={t}&icon_color={ic}&text_color={tx}&hide_border=true"
     dv = '<img src="assets/divider.svg" width="100%" alt="" />'
     hd = lambda n, a: f'<img src="assets/h-{n}.svg" width="100%" alt="{a}" />'
     sk = lambda ids, a: f'  <img src="https://skillicons.dev/icons?i={ids}&theme=dark" alt="{a}" />'
@@ -293,14 +292,7 @@ Currently at PT. Polaris Web, also studying math at Universitas Terbuka. Yes, I 
 {hd("stats", "Stats")}
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=meQlause&show_icons=true&count_private=true&include_all_commits=true&{col}" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meQlause&exclude_repo=KNN-Image-Classification&layout=compact&langs_count=8&{col}" alt="Top languages" />
-</p>
-<p>
   <img src="https://streak-stats.demolab.com?user=meQlause&background={bg}&ring={ic}&fire=ec4899&currStreakLabel={t}&sideLabels={t}&currStreakNum={tx}&sideNums={tx}&dates=6b7aa8&stroke=252d52&hide_border=true" alt="GitHub streak" />
-</p>
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=meQlause&bg_color={bg}&color={t}&line={ic}&point=ec4899&area=true&area_color={ic}&hide_border=true" width="100%" alt="Contribution activity" />
 </p>
 
 {dv}

@@ -50,14 +50,7 @@ Currently at PT. Polaris Web, also studying math at Universitas Terbuka. Yes, I 
 <img src="assets/h-stats.svg" width="100%" alt="Stats" />
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=meQlause&show_icons=true&count_private=true&include_all_commits=true&bg_color=0b0f1a&title_color=22d3ee&icon_color=8b5cf6&text_color=c9d4f5&hide_border=true" alt="GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meQlause&exclude_repo=KNN-Image-Classification&layout=compact&langs_count=8&bg_color=0b0f1a&title_color=22d3ee&icon_color=8b5cf6&text_color=c9d4f5&hide_border=true" alt="Top languages" />
-</p>
-<p>
   <img src="https://streak-stats.demolab.com?user=meQlause&background=0b0f1a&ring=8b5cf6&fire=ec4899&currStreakLabel=22d3ee&sideLabels=22d3ee&currStreakNum=c9d4f5&sideNums=c9d4f5&dates=6b7aa8&stroke=252d52&hide_border=true" alt="GitHub streak" />
-</p>
-<p>
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=meQlause&bg_color=0b0f1a&color=22d3ee&line=8b5cf6&point=ec4899&area=true&area_color=8b5cf6&hide_border=true" width="100%" alt="Contribution activity" />
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="" />
