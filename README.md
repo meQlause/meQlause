@@ -1,86 +1,73 @@
-## Hey there 👋, I'm [Ardial!](https://github.com/meQlause)
-
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-0e76a8?style=flat-square&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/ardial)
-
-### Glad to see you here! 
-👋 Hey there! I’m Ardial — a Software Engineer coding away from sunny Semarang, Indonesia 🇮🇩.
-
-I thrive at the crossroads of Web3 and backend engineering, where smart contracts meet scalable infrastructure. Whether it’s writing Solidity, Scrypto, or Rust, or spinning up containers with Docker and Kubernetes, I love turning complex tech into powerful, real-world apps.
-
-⚙️ My toolbelt includes: Node.js, NestJS, Next.js, React, Laravel, and more. If it runs code and builds cool stuff, I’ve probably poked it.
-
-Lately, I’ve been diving deep into the magical overlap of blockchain and productivity tools — building things from zero to deployed, backend to frontend, Dev to Ops 🚀
-
-When I’m not hacking on side projects, I’m probably debugging life over a cup of coffee or binging tech videos on YouTube ☕💻
-
-<hr>
-<h3 align="left">✨ Random Dev Quote::</h3>
-<p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev Quote" />
-</p>
-<hr>
-
-<img align="right" height="250" width="375" alt="" src="https://raw.githubusercontent.com/iampavangandhi/iampavangandhi/master/gifs/coder.gif" />
-
-### Talking about Personal Stuff:
-
-- 🛠 &nbsp; I’m currently attending bootcamp at Harisenin.
-- 🚀 &nbsp; I’m currently exploring Web3/Web2 and game development.
-- 👾 &nbsp; Fun fact: Equal is Not Always Equal in JS.
-- 📫 &nbsp; Reach me out: me@ardial.tech.
-
-### My Absolute Favorites:
-
-- 💻 &nbsp; I love exploring new technologies and building cool stuff.
-- 📰 &nbsp; Reading, writing & watching Tech Stuff whenever possible.
-
-### Languages and Tools:
-
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" alt="javascript"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png" alt="typescript"></code>
-<code><img height="30" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png" alt="python"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" alt="nodejs"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" alt="react"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sql/sql.png" alt="sql"></code>
-<code><img height="27" src="https://encrypted-tbn0.gstatic.com/images?q=tbn%3AANd9GcSTTzPAw-55ssm1Im594xYZ9eRQu2JylrkYLg&usqp=CAU" alt="mongodb"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" alt="terminal"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/rust-lang/rust-artwork/master/logo/rust-logo-blk.svg" alt="Rust"></code>
-<code><img height="27" src="https://raw.githubusercontent.com/github/explore/main/topics/linux/linux.png" alt="linux"></code>
-
-### Projects and Dev Stuffs:
-
-<details>
-  <summary><b>⚡ Github Stats</b></summary>
-
-  <br />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=meQlause&show_icons=true&hide_border=true&count_private=true&include_all_commits=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meQlause&exclude_repo=KNN-Image-Classification&show_icons=true&hide_border=true&layout=compact&langs_count=15"/>
-</details>
-
-<details>
-  <summary><b>☄️ Github Streaks</b></summary>
-
-  <br />
-  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=meQlause&hide_border=true" />
-</details>
-
-<details>
-  <br />
-  <summary><b>⚙️ Things I use to get stuff done</b></summary>
-  	<ul>
-  	  <li><b>OS:</b> Windows 11</li>
-  	  <li><b>Browser: </b> Chrome</li>
-	    <li><b>Terminal: </b> ZSH: Oh My Zsh (PowerLevel10k)</li>
-	    <li><b>Code Editor:</b> Cursor - AI integrated</li>
- 	    <li><b>Other Tools:</b> Postman, Notion, Bitwarden and Raindrop</li>
-	</ul>
-</details>
-
-#
-
 <div align="center">
 
-### Show some ❤️ by starring some of the repositories!
+<img src="assets/header.svg" width="100%" alt="ARDIAL - Software Engineer" />
+
+<p>
+  <a href="https://ardial.my.id"><img src="https://img.shields.io/badge/WEBSITE-ardial.my.id-0b0f1a?style=for-the-badge&labelColor=0b0f1a&color=22d3ee" alt="Website" /></a>
+  <a href="https://www.linkedin.com/in/ardial"><img src="https://img.shields.io/badge/LINKEDIN-in%2Fardial-0b0f1a?style=for-the-badge&labelColor=0b0f1a&color=8b5cf6" alt="LinkedIn" /></a>
+  <a href="mailto:contact@ardial.my.id"><img src="https://img.shields.io/badge/EMAIL-contact%40ardial.my.id-0b0f1a?style=for-the-badge&labelColor=0b0f1a&color=ec4899" alt="Email" /></a>
+</p>
+
+hi, I'm Ardial :D I used to run a factory machine in South Korea 12 hours a day, 6 days a week, and wrote blockchain code at night.<br />
+Plot twist: now it's my actual job wkwkwk. T-shaped engineer: design, build, deploy, then run it in prod.<br />
+Currently at PT. Polaris Web, also studying math at Universitas Terbuka. Yes, I sleep sometimes.
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/h-journey.svg" width="100%" alt="Journey" />
+
+<img src="assets/journey.svg" width="100%" alt="Timeline from IT support intern in 2017 to software developer in 2026" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/h-projects.svg" width="100%" alt="Projects" />
+
+<p align="center">
+  <a href="https://github.com/meQlause/simpul-monorepo"><img src="assets/card-simpul.svg" width="49%" alt="Simpul" /></a>
+  <a href="https://github.com/meQlause/mnemo"><img src="assets/card-mnemo.svg" width="49%" alt="Mnemo" /></a>
+  <a href="https://github.com/meQlause/treecord-frontend"><img src="assets/card-treecord.svg" width="49%" alt="Treecord" /></a>
+  <a href="https://github.com/meQlause/Qswap"><img src="assets/card-qswap.svg" width="49%" alt="QSwap" /></a>
+  <a href="https://github.com/meQlause/JackCompiler"><img src="assets/card-jack.svg" width="49%" alt="Jack toolchain" /></a>
+  <a href="https://github.com/meQlause/pspt"><img src="assets/card-plugins.svg" width="49%" alt="Claude Code plugins: pspt and q-motion" /></a>
+  <a href="https://github.com/meQlause/NovaMail"><img src="assets/card-novamail.svg" width="49%" alt="NovaMail" /></a>
+  <a href="https://github.com/meQlause/xeno-swarm"><img src="assets/card-xeno-swarm.svg" width="49%" alt="Xeno Swarm: Last Light" /></a>
+</p>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/h-stack.svg" width="100%" alt="Stack" />
+
+<p>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind&theme=dark" alt="Frontend" /><br />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,go,laravel,python,fastapi&theme=dark" alt="Backend" /><br />
+  <img src="https://skillicons.dev/icons?i=rust,solidity,cs,unity,blender&theme=dark" alt="Systems, chain and game" /><br />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,azure,githubactions,linux,debian&theme=dark" alt="Infra" /><br />
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis&theme=dark" alt="Data" />
+</p>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/h-stats.svg" width="100%" alt="Stats" />
+
+<p>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=meQlause&show_icons=true&count_private=true&include_all_commits=true&bg_color=0b0f1a&title_color=22d3ee&icon_color=8b5cf6&text_color=c9d4f5&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=meQlause&exclude_repo=KNN-Image-Classification&layout=compact&langs_count=8&bg_color=0b0f1a&title_color=22d3ee&icon_color=8b5cf6&text_color=c9d4f5&hide_border=true" alt="Top languages" />
+</p>
+<p>
+  <img src="https://streak-stats.demolab.com?user=meQlause&background=0b0f1a&ring=8b5cf6&fire=ec4899&currStreakLabel=22d3ee&sideLabels=22d3ee&currStreakNum=c9d4f5&sideNums=c9d4f5&dates=6b7aa8&stroke=252d52&hide_border=true" alt="GitHub streak" />
+</p>
+<p>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=meQlause&bg_color=0b0f1a&color=22d3ee&line=8b5cf6&point=ec4899&area=true&area_color=8b5cf6&hide_border=true" width="100%" alt="Contribution activity" />
+</p>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/h-about.svg" width="100%" alt="About" />
+
+<img src="assets/about.svg" width="100%" alt="Terminal: whoami, languages, fun fact, status" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+thanks for dropping by, jangan lupa star ya :D
 
 </div>
