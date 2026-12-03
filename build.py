@@ -80,12 +80,14 @@ def header():
                 f"{pc(0.01):.2f}%{{opacity:1;transform:translateX(0)}}{pc(1.8):.2f}%,{pc(4):.2f}%{{opacity:1;transform:translateX({wd:.1f}px)}}"
                 f"{pc(4.3):.2f}%,100%{{opacity:0;transform:translateX({wd:.1f}px)}}}}"
                 f".k{i}{{animation:t{i} {total}s linear infinite;transform-box:fill-box;transform-origin:left center}}"
-                f".q{i}{{animation:c{i} {total}s linear infinite}}")
-        sdefs += f'<clipPath id="cp{i}"><rect class="k{i}" x="{x0:.1f}" y="180" width="{wd:.1f}" height="50"/></clipPath>'
-        sbody += (f'<g clip-path="url(#cp{i})"><text class="m" x="{x0:.1f}" y="215" font-size="26" fill="#cfe9ff" '
-                 f'textLength="{wd:.1f}" lengthAdjust="spacing">{escape(t)}</text></g>'
-                 f'<rect class="q{i}" x="{x0+2:.1f}" y="192" width="3" height="28" fill="{C1}" opacity="0"/>')
-    css += "@media (prefers-reduced-motion: reduce){.k1,.k2,.k3,.q0,.q1,.q2,.q3{display:none}}"
+                f".q{i}{{animation:c{i} {total}s linear infinite}}"
+                f"@keyframes v{i}{{0%,{pc(0):.2f}%{{opacity:0}}{pc(0.01):.2f}%,{pc(4):.2f}%{{opacity:1}}{pc(4.3):.2f}%,100%{{opacity:0}}}}"
+                f".v{i}{{animation:v{i} {total}s linear infinite}}")
+        sdefs += f'<clipPath id="cp{i}"><rect class="k{i}" x="{x0:.1f}" y="152" width="{wd:.1f}" height="50"/></clipPath>'
+        sbody += (f'<g class="v{i}" opacity="0"><g clip-path="url(#cp{i})"><text class="m" x="{x0:.1f}" y="187" font-size="26" fill="#cfe9ff" '
+                 f'textLength="{wd:.1f}" lengthAdjust="spacing">{escape(t)}</text></g></g>'
+                 f'<rect class="q{i}" x="{x0+2:.1f}" y="164" width="3" height="28" fill="{C1}" opacity="0"/>')
+    css += "@media (prefers-reduced-motion: reduce){.k1,.k2,.k3,.q0,.q1,.q2,.q3,.v1,.v2,.v3{display:none}.v0{opacity:1}}"
     defs = (lin("bgl", ("#0f1530", BG), 0, 1) + sweep_grad("gs", 500) + GLOW + GRID + lin("ln", (C1, C2, C3))
             + '<clipPath id="pc"><rect width="1000" height="300" rx="24"/></clipPath>'
             + '<mask id="tm"><text x="500" y="150" text-anchor="middle" font-size="124" font-weight="800" letter-spacing="16" fill="#fff">ARDIAL</text></mask>'
@@ -170,17 +172,19 @@ def about():
                 f"@keyframes c{i}{{0%,{pc(s):.2f}%{{opacity:0;transform:translateX(0)}}{pc(s+.01):.2f}%{{opacity:1}}"
                 f"{pc(e):.2f}%{{opacity:1;transform:translateX({len(cmd)*cw}px)}}{pc(o+.3):.2f}%,100%{{opacity:0;transform:translateX({len(cmd)*cw}px)}}}}"
                 f".a{i}{{animation:a{i} {T}s linear infinite;transform-box:fill-box;transform-origin:left center}}"
-                f".b{i}{{animation:b{i} {T}s linear infinite}}.c{i}{{animation:c{i} {T}s linear infinite}}")
+                f".b{i}{{animation:b{i} {T}s linear infinite}}.c{i}{{animation:c{i} {T}s linear infinite}}"
+                f"@keyframes v{i}{{0%,{pc(s):.2f}%{{opacity:0}}{pc(s+.01):.2f}%,{r}%{{opacity:1}}100%{{opacity:0}}}}"
+                f".v{i}{{animation:v{i} {T}s linear infinite}}")
         defs += f'<clipPath id="k{i}"><rect class="a{i}" x="30" y="{y-18}" width="{len(cmd)*cw+4}" height="26"/></clipPath>'
-        body += (f'<g clip-path="url(#k{i})"><text class="m" x="30" y="{y}" font-size="15" textLength="{len(cmd)*cw}" fill="{C1}">'
-                 f'<tspan fill="{C3}">$</tspan>{escape(cmd[1:])}</text></g>'
+        body += (f'<g class="v{i}" opacity="0"><g clip-path="url(#k{i})"><text class="m" x="30" y="{y}" font-size="15" textLength="{len(cmd)*cw}" fill="{C1}">'
+                 f'<tspan fill="{C3}">$</tspan>{escape(cmd[1:])}</text></g></g>'
                  f'<rect class="c{i}" x="31" y="{y-14}" width="8" height="18" fill="{C1}" opacity="0"/>')
         oy = y
         for txt, col in outs:
             oy += 22
             body += f'<text class="m b{i}" x="46" y="{oy}" font-size="14" fill="{col}" opacity="0">{escape(txt)}</text>'
         y = oy + 26
-    css += "@media (prefers-reduced-motion: reduce){.b0,.b1,.b2,.b3{opacity:1}.c0,.c1,.c2,.c3{display:none}}"
+    css += "@media (prefers-reduced-motion: reduce){.b0,.b1,.b2,.b3,.v0,.v1,.v2,.v3{opacity:1}.c0,.c1,.c2,.c3{display:none}}"
     body += f'<text class="m" x="30" y="{y}" font-size="15" fill="{C3}">$</text><rect class="bl" x="46" y="{y-14}" width="8" height="18" fill="{C1}"/>'
     dots = "".join(f'<circle cx="{28+i*22}" cy="24" r="6" fill="{c}"/>' for i, c in enumerate(("#ff5f57", "#febc2e", "#28c840")))
     frame = (f'{panel(w, h, 16)}<rect x=".5" y=".5" width="{w-1}" height="{h-1}" rx="16" fill="none" stroke="#2a3360"/>'
